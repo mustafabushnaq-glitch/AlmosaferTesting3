@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-11T02:27:19 EET" name="Default suite" finished-at="2026-07-11T02:28:06 EET" duration-ms="47649">
+    <groups>
+    </groups>
+    <test started-at="2026-07-11T02:27:19 EET" name="Default test" finished-at="2026-07-11T02:28:06 EET" duration-ms="47649">
+      <class name="MyTestCases.MyTestCases">
+        <test-method is-config="true" signature="mySetup()[pri:0, instance:MyTestCases.MyTestCases@753432a2]" started-at="2026-07-11T02:27:19 EET" name="mySetup" finished-at="2026-07-11T02:27:20 EET" duration-ms="1585" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mySetup -->
+        <test-method signature="test()[pri:0, instance:MyTestCases.MyTestCases@753432a2]" started-at="2026-07-11T02:27:20 EET" name="test" finished-at="2026-07-11T02:28:06 EET" duration-ms="46007" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test -->
+      </class> <!-- MyTestCases.MyTestCases -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
